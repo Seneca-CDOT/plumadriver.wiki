@@ -29,3 +29,7 @@
   - **matchCapabilities(capabilties)** - accepts a validated and merged capabilties object. Returns an object with the matched, supported capabilties.
   
   - **elementRetrieval(startNode, strategy, selector)** -  accepts and uses a known [WebElement](#) (startNode), a [strategy](https://w3c.github.io/webdriver/#dfn-strategy) (string) and a selector to find elements within the DOM created by the Browser object.
+
+  - **executeScript(script, args)** Creates a function from the provided script argument (string) and passes the parameters contained within the args object to the newly created function. Executes the function within the DOM object created by the remote end node (jsdom)
+
+  - **sendKeysToElement(text, elementId)** Accepts a string containing user provided text along with an elementId where the text will be inserted if valid.
